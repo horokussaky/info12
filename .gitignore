@@ -1,0 +1,10 @@
+# PASTAS GERAIS
+/vendor/
+
+/logs/
+
+# Banco de Dados
+*.sql
+
+# Sistema
+*.env
